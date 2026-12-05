@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "anchorcharge",
+  "version": "1.0.0",
+  "name": "AnchorCharge",
+  "description": "Press 3: switch to anchor, place it, switch to glowstone, charge it once.",
+  "authors": ["AR_LEGENDZ"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.arlegendz.anchorcharge.AnchorChargeClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
